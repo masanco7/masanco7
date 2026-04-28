@@ -1,16 +1,21 @@
-## Hi there 👋
+## Mario Sanchis Colomer
 
-<!--
-**masanco7/masanco7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Salesforce Core Developer · Junior** · Valencia, España  
+Construyo cosas reales mientras aprendo.
 
-Here are some ideas to get you started:
+Disponible para mi primer empleo full-time dentro del ecosistema Salesforce en España.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack principal
+
+Salesforce (Apex · LWC · Flow Builder · SOQL · Service Cloud) · Angular 21 · TypeScript · NestJS · FastAPI · PostgreSQL · Linux/nginx
+
+### En producción
+
+- **[Portfolio](https://portfolio.masanco-hub.com)** — Astro 6 · TypeScript · i18n ES/EN
+- **[JASB Energía & Telco](https://jasbct.com)** — sitio corporativo con i18n custom
+- **Gym Tracker** — PWA Angular zoneless · FastAPI · offline-first *(privado)*
+- **POLYBOT** — sistema multi-agente de trading sobre Polymarket *(privado)*
+
+---
+
+[Portfolio](https://portfolio.masanco-hub.com) · [LinkedIn](https://www.linkedin.com/in/mario-sanchis-colomer) · [Trailhead](https://www.salesforce.com/trailblazer/mariosanchiscolomer)
